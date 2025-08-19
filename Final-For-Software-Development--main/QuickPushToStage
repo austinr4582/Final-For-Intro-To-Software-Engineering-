@@ -1,0 +1,37 @@
+Change the XX to your Group number and commit to your repository
+
+Open a terminal in Visual Studio code.
+
+Copy the following line and hit enter:
+sftp adminXX@159.89.189.19
+
+Enter your password
+
+Copy the following line changing studentX to your branch name and hit enter
+cd /var/www/html/groupXX/stage/studentX
+
+Check to see if you changed to the correct directory
+pwd
+
+Copy the following line and hit enter
+put -r website/*
+
+Verify the files are there with
+ls -al
+
+This will do a quick more of your code to the server 
+for testing without checking into your branch
+
+If permission is denied, you may need to ssh and change the directory again to give permission:
+chmod 755 RollingPrototype
+chmod 755 diverDemo
+----------------------------------------------------
+Specific commands for Group 11 - still need to replace studentX
+
+sftp admin11@159.89.189.19
+cd /var/www/html/group11/stage/studentX
+pwd
+put -r website/*
+chmod 755 RollingPrototype
+chmod 755 diverDemo
+ls -al

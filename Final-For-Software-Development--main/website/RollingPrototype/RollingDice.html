@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+
+<head>
+    <title>Rolling for Results!</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            border: 1px solid;
+        }
+
+        th,
+        td {
+            padding: 15px;
+            text-align: left;
+            border: 1px solid;
+        }
+    </style>
+
+</head>
+
+<body>
+    <canvas hidden id="diceCanvas" width="400" height="400" data-processing-sources="DiceRoller.js"></canvas><br>
+
+    <input type="button" value="Roll Dice" onClick="startRoll('diceCanvas');">
+    <input type="button" value="Score Roll" onClick="scoreRoll('diceCanvas');">
+
+    <!--script src="https://cdnjs.cloudflare.com/ajax/libs/processing.js/1.6.0/processing.min.js"></script-->
+    <script src="processing.min.js"></script>
+    <script type="text/javascript">
+        //we pass in the canvas id that houses our sketch, 
+        function startRoll(id) {
+            diceCanvas.removeAttribute("hidden");
+            scoreCard.setAttribute("hidden",true);
+            //we assign our processing sketch to the variable pjs
+            var pjs = Processing.getInstanceById(id);
+            //we call the rollDice() function inside our processing sketch 
+            pjs.startRoll();
+        }
+        
+        function scoreRoll(id) {
+            scoreCard.removeAttribute("hidden");
+            diceCanvas.setAttribute("hidden",true);
+            //we assign our processing sketch to the variable pjs
+            var pjs = Processing.getInstanceById(id);
+            //TODO 
+            //var diceResult = pjs.getDice();
+
+            //show the potential scores
+            //user selects the cat to score
+
+            //just dummy select cat
+            aces.innerHTML = 10;
+        }
+    </script>
+    <table id="scoreCard" >
+        <tr>
+            <th>Category</td>
+            <th>Score</td>
+        <tr>
+        <tr>
+            <td>Aces</td>
+            <td id="aces"></td>
+        <tr>
+        <tr>
+            <td>Twos</td>
+            <td id="twos"></td>
+        <tr>
+        <tr>
+            <td>Threes</td>
+            <td id="threes"></td>
+        <tr>
+        <tr>
+            <td>Fours</td>
+            <td id="fours"></td>
+        <tr>
+        <tr>
+            <td>Fives</td>
+            <td id="fives"></td>
+        <tr>
+        <tr>
+            <td>Sixes</td>
+            <td id="sixes"></td>
+        <tr>
+        <tr>
+            <td>Total</td>
+            <td id="upperSubTotal"></td>
+        <tr>
+        <tr>
+            <td>Bonus</td>
+            <td id="bonus"></td>
+        <tr>
+        <tr>
+            <td>Upper Total</td>
+            <td id="upperTotal"></td>
+        <tr>
+        <tr></tr>
+        <tr>
+            <td>3 of a Kind</td>
+            <td id="threeOfKind"></td>
+        <tr>
+        <tr>
+            <td>4 of a Kind</td>
+            <td id="fourOfKind"></td>
+        <tr></tr>
+
+    </table>
+</body>
+
+</html>

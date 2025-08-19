@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Untitled Document</title>
+</head>
+
+<body>
+	<h1>Log In</h1>
+	<!--php to quesry databse and check password-->
+	<form method="post" action="./LogIn.php"> <!--change to .php later-->
+	 	<label for="username">Username:</label><br>
+	 	<input type="text" id="username" name="username"><br>
+	 	<label for="password">Password:</label><br>
+	 	<input type="password" id="password" name="password"> <br>
+		<input type="submit" value="Submit">
+	</form>
+	<!--forward username as hidden field-->
+	<form action="userAdd.php">
+		<input type="submit" value="Create Account" />
+	</form>
+</body>
+</html>

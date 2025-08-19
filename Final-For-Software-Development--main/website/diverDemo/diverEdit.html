@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<body>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<h2>User Edit</h2>
+<input id="FullName" value="test"/>
+<input disabled id="DiverID" value="test"/>
+
+<script>
+
+$.ajax({
+type: "POST",
+url: "./diverEdit.php",
+data: "searchid=1"
+
+})
+.done(function( response ) {
+	var users = $.parseJSON(response);
+	for (var i = 0; i < users.length; i++) {
+	    document.getElementById("FullName").value = users[i]["FullName"];
+	    document.getElementById("DiverID").value = users[i]["DiverID"];
+
+	}
+	
+});
+</script>
+<br>
+
+<div id="result"></div>
+<body>
+<html>
+

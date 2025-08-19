@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <link rel="stylesheet" href="adminStyle.css">
+  </head>
+<body>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+<h2>User Search</h2>
+  <form action="./userSearch.php" method="post">
+  	Search name:<input type="text" name="searchname">
+      <input type="submit" value="Search" >
+  </form>
+  <br>
+<p class="divertable"></p>
+<script>
+$.ajax({
+method: "POST",
+url: "userSearch.php"
+})
+.done(function( response ) {
+    $("p.divertable").html(response);
+  });
+</script>
+<br>
+
+<div id="result"></div>
+
+<body>
+<html>

@@ -1,0 +1,14 @@
+/* CSS Document */
+button{
+	border-radius: 12px;
+	display: block;
+	margin: 5px;
+}
+a.button {
+    padding: 10px 6px;
+    border: 1px outset buttonborder;
+    border-radius: 3px;
+    color: buttontext;
+    background-color: buttonface;
+    text-decoration: none;
+}

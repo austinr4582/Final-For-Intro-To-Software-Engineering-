@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<body>
+  <!-- Include Jquery library from a CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+  <!-- Page heading -->
+<h1>Create Account</h1>
+<br>
+
+<!-- Form to collect user information for creating an account-->
+<form method="post" action="./userAdd.php">
+
+  <!-- Input field for the user's first name -->
+First Name: <input name="firstName" type="text" required><br>
+
+<!-- Input field for the user's last name -->
+Last Name: <input name="lastName" type="text" required><br>
+
+<!-- Input field for the user's email -->
+Email: <input name="email" type="email" required><br>
+
+<!-- Input field for the user's username -->
+Username: <input name="username" type="text" required><br>
+
+<!-- Input field for the user's password (hidden input type for privacy) -->
+Password: <input name="password" type="password" required><br>
+
+<!-- Submit button to send form data to "userAdd.php" -->
+<input type="submit" value="Create Account">
+
+</form>
+
+<!-- Button to return to the login page -->
+<form action="Logout.php">
+  <input type="submit" value="Back to Log In" />
+</form>  
+
+<!-- Placeholder div for any potential results or messages -->
+<div id="result"></div>
+<body>
+<html>
